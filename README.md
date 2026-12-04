@@ -48,3 +48,17 @@ live server extencion que permite ver en tiempo real y modifcaciones la pagina
 
 ## Captura
 Pendiente.
+## Clase del 04/12/2026 — Proyecto Integrador YoLo (TP10)
+## BITACORA.md
+### Qué hicimos
+- Revisamos la consigna de [TP 10 - Proyecto Integrador](https://classroom.google.com/h) y el mapa del sistema en [TP N°10 — Proyecto integrador YoLo · Redes I](https://prof-nkocussi.github.io/App-Web-Redes-1/unidades/tp10.html) (app web, servidor Node.js/Express en puerto 3000, broker MQTT Mosquitto en puerto 1883 y robot YoLo v1 con comandos HTTP/MQTT y video  directo por HTTP).
+- Actualizamos y subimos el `README.md` al repositorio [YoLo-Bianchini-y-cardozo-tp9](https://github.com/lautarobianchini30-sys/YoLo-Bianchini-y-cardozo-tp9), dejando marcadas como `"Pendiente."` las secciones futuras del proyecto.
+- Revisamos el avance y la organización de tareas en [Mi tablero de Trello](https://trello.com/b/gT7TzCzb/mi-tablero-de-trello#trello-board-root).
+
+### Problemas que tuvimos
+- En la consola de Git (`C:\Users\User\Downloads\plantilla-tp8`), al intentar hacer `git commit` sin haber corrido antes `git add`, el comando no registró cambios (`no changes added to commit`).
+- En la vista de comparación de ramas (`main` vs `principal`) en GitHub apareció que ambas ramas tienen historiales distintos, y en el *diff* del `README.md` quedaron líneas previas junto con las nuevas sin limpiar del todo el formato.
+
+### Qué decidimos
+- Usar `git add` antes de cada `git commit` y hacer `git push` para mantener actualizado el repositorio.
+- Continuar avanzando en las siguientes etapas del TP10 (red/IP, código de la app y documentación) y registrar cada nueva sesión en `BITACORA.md`.
